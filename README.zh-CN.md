@@ -56,4 +56,4 @@ DLL 输出到 `dist\Mods\Plugins\`。每次 push 都会由 CI 构建。
 
 ## 许可
 
-MIT，见 [LICENSE](LICENSE)。随附：`third_party/EDFModLoader/PluginAPI.h`（MIT）和 `third_party/edf6-cpk`（来自 momotori01 的 EDF6MultiSlot 的 CPK / CRILAYLA 读取器，公有领域）。
+GPL-3.0-or-later，见 [LICENSE](LICENSE)（2026-12-16 之前发布的版本为 MIT）。随附：`third_party/EDFModLoader/PluginAPI.h`（MIT）和 `third_party/edf6-cpk`（来自 momotori01 的 EDF6MultiSlot 的 CPK / CRILAYLA 读取器，公有领域）。

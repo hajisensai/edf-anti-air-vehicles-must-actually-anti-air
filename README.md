@@ -73,5 +73,5 @@ Keplers will not behave the same for everyone. Have every player install it. Rev
 
 ## License
 
-MIT, see [LICENSE](LICENSE). Bundled: `third_party/EDFModLoader/PluginAPI.h` (MIT) and
+GPL-3.0-or-later, see [LICENSE](LICENSE) (releases before 2026-12-16 were MIT). Bundled: `third_party/EDFModLoader/PluginAPI.h` (MIT) and
 `third_party/edf6-cpk` (CPK / CRILAYLA readers from EDF6MultiSlot by momotori01, public domain).
